@@ -31,3 +31,22 @@ Be sure to `set.seed(445)`.
 
 Turn in in a pdf of your homework to canvas using the provided Rmd file as a template. Your Rmd file on the server will also be used in grading, so be sure they are identical.
 
+**Be sure to share your server project with the instructor and grader. You only need to do this once per semester.**
+
+1. Open your `homeworks` project on liberator.stat.colostate.edu
+2. Click the drop down on the project (top right side) > Share Project...
+    
+    <div class="figure">
+    <img src="share_project.png" alt="plot of chunk unnamed-chunk-1" width="25%" />
+    <p class="caption">plot of chunk unnamed-chunk-1</p>
+    </div>
+  
+3. Click the drop down and add "dsci445instructors" to your project.
+
+    <div class="figure">
+    <img src="share_dropdown.png" alt="plot of chunk unnamed-chunk-2" width="25%" />
+    <p class="caption">plot of chunk unnamed-chunk-2</p>
+    </div>
+
+This is how you **receive points** for reproducibility on your homework!
+
